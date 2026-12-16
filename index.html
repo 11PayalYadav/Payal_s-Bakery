@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payal's Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Connect JavaScript -->
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <div class="announcement">
+        Freshly baked with love! Order your favourite treats today.
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Payal's <span>Bakery</span></a>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="cart-button" id="cartButton">
+                🛒 Cart (<span id="cartCount">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HOME -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">A LITTLE SLICE OF HAPPINESS</p>
+                <h1>Every bite tells<br><em>a sweet story.</em></h1>
+                <p>Handcrafted cakes, delightful pastries and freshly baked treats made with love.</p>
+                <a href="#menu" class="btn">Explore Our Menu</a>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="features">
+            <div>✦ Freshly Baked</div>
+            <div>♡ Made With Love</div>
+            <div>✧ Quality Ingredients</div>
+            <div>♧ Special Moments</div>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="section" id="categories">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT ARE YOU CRAVING?</p>
+                <h2>Explore Our Categories</h2>
+            </div>
+
+            <div class="category-grid">
+                <a href="#menu" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85" alt="Cake">
+                    <h3>Cakes</h3>
+                </a>
+
+                <a href="#menu" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=85" alt="Cupcakes">
+                    <h3>Cupcakes</h3>
+                </a>
+
+                <a href="#menu" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=85" alt="Cookies">
+                    <h3>Cookies</h3>
+                </a>
+
+                <a href="#menu" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=85" alt="Pastries">
+                    <h3>Pastries</h3>
+                </a>
+            </div>
+        </section>
+
+        <!-- MENU -->
+        <section class="section menu-section" id="menu">
+            <div class="section-heading">
+                <p class="eyebrow">OUR CUSTOMER FAVOURITES</p>
+                <h2>Our Delicious Menu</h2>
+            </div>
+
+            <div class="menu-tools">
+                <input type="search" id="productSearch" placeholder="Search products...">
+
+                <select id="categoryFilter">
+                    <option value="all">All Treats</option>
+                    <option value="cake">Cakes</option>
+                    <option value="cupcake">Cupcakes</option>
+                    <option value="cookie">Cookies</option>
+                    <option value="pastry">Pastries</option>
+                </select>
+            </div>
+
+            <div class="product-grid">
+
+                <div class="product-card" data-category="cake">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85" alt="Chocolate cake">
+                    <div class="product-info">
+                        <h3>Chocolate Truffle Cake</h3>
+                        <p>Rich chocolate layers with silky ganache.</p>
+                        <strong>₹450</strong>
+                        <button class="add-button" data-name="Chocolate Truffle Cake" data-price="450">Add to Cart +</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cupcake">
+                    <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=85" alt="Vanilla cupcakes">
+                    <div class="product-info">
+                        <h3>Vanilla Cupcakes</h3>
+                        <p>Soft vanilla sponge with creamy frosting.</p>
+                        <strong>₹80</strong>
+                        <button class="add-button" data-name="Vanilla Cupcakes" data-price="80">Add to Cart +</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cookie">
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=85" alt="Cookies">
+                    <div class="product-info">
+                        <h3>Choco Chip Cookies</h3>
+                        <p>Crunchy cookies with chocolate chips.</p>
+                        <strong>₹120</strong>
+                        <button class="add-button" data-name="Choco Chip Cookies" data-price="120">Add to Cart +</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pastry">
+                    <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=85" alt="Pastry">
+                    <div class="product-info">
+                        <h3>Fresh Cream Pastry</h3>
+                        <p>Light, fluffy and filled with fresh cream.</p>
+                        <strong>₹90</strong>
+                        <button class="add-button" data-name="Fresh Cream Pastry" data-price="90">Add to Cart +</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cake">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=85" alt="Strawberry cake">
+                    <div class="product-info">
+                        <h3>Strawberry Delight</h3>
+                        <p>Fruity cake with smooth whipped cream.</p>
+                        <strong>₹500</strong>
+                        <button class="add-button" data-name="Strawberry Delight" data-price="500">Add to Cart +</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cookie">
+                    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=85" alt="Butter cookies">
+                    <div class="product-info">
+                        <h3>Butter Cookies</h3>
+                        <p>Classic buttery biscuits for tea-time.</p>
+                        <strong>₹100</strong>
+                        <button class="add-button" data-name="Butter Cookies" data-price="100">Add to Cart +</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <p id="noResults" hidden>No products found.</p>
+        </section>
+
+        <!-- OFFER -->
+        <section class="offer">
+            <h2>Make Your Celebrations Special!</h2>
+            <p>Custom cakes for birthdays, anniversaries and happy moments.</p>
+            <a href="#contact" class="btn light-btn">Order a Custom Cake</a>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about" id="about">
+            <div>
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=85" alt="Bakery">
+            </div>
+
+            <div>
+                <p class="eyebrow">A LITTLE ABOUT US</p>
+                <h2>Baked With Passion, Served With Love.</h2>
+                <p>At Payal's Bakery, we believe that the sweetest memories are made around good food. Every cake, cookie and pastry is prepared with care, quality ingredients and lots of love.</p>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">LET'S TALK SWEETNESS</p>
+                <h2>Contact Us</h2>
+            </div>
+
+            <form id="contactForm">
+                <label for="customerName">Your Name</label>
+                <input type="text" id="customerName" placeholder="Enter your name" required>
+
+                <label for="customerEmail">Email Address</label>
+                <input type="email" id="customerEmail" placeholder="Enter your email" required>
+
+                <label for="customerMessage">Your Message</label>
+                <textarea id="customerMessage" rows="4" placeholder="Write your message..." required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+                <p id="formMessage" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>Payal's Bakery</h2>
+        <p>Freshly baked happiness, made just for you.</p>
+        <p>© <span id="year"></span> Payal's Bakery. All rights reserved.</p>
+    </footer>
+
+    <!-- CART PANEL -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+        <div class="cart-heading">
+            <h2>Your Cart</h2>
+            <button id="closeCart">✕</button>
+        </div>
+
+        <div id="cartItems">
+            <p>Your cart is empty!</p>
+        </div>
+
+        <div class="cart-footer">
+            <h3>Total: <span id="cartTotal">₹0</span></h3>
+            <button class="btn" id="checkoutButton">Checkout</button>
+            <small>Demo only — no real payment is processed.</small>
+        </div>
+    </aside>
+
+</body>
+</html>
